@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "ShowdownSupport",
+  "version": "0.1.0",
+  "description": "Suggests optimal moves and switches during Pokemon Showdown battles using deterministic damage analysis.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://play.pokemonshowdown.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "ShowdownSupport"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://play.pokemonshowdown.com/*"],
+      "js": ["content.js"],
+      "css": ["assets/overlay.css"],
+      "run_at": "document_idle",
+      "world": "ISOLATED"
+    },
+    {
+      "matches": ["https://play.pokemonshowdown.com/*"],
+      "js": ["bridge.js"],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["bridge.js", "assets/*"],
+      "matches": ["https://play.pokemonshowdown.com/*"]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ShowdownSupport</title>
+    <link rel="stylesheet" href="assets/popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>ShowdownSupport</h1>
+      <p class="subtitle">Move recommender for Pokemon Showdown</p>
+    </header>
+
+    <section class="setting">
+      <label class="toggle">
+        <input type="checkbox" id="enabled" />
+        <span>Enable suggestions</span>
+      </label>
+    </section>
+
+    <section class="setting">
+      <label for="aggressiveness">Play style</label>
+      <select id="aggressiveness">
+        <option value="safe">Safe (favor survival)</option>
+        <option value="balanced" selected>Balanced</option>
+        <option value="aggressive">Aggressive (favor damage)</option>
+      </select>
+    </section>
+
+    <section class="setting">
+      <label class="toggle">
+        <input type="checkbox" id="showDamage" checked />
+        <span>Show damage percentages</span>
+      </label>
+    </section>
+
+    <section class="setting">
+      <label class="toggle">
+        <input type="checkbox" id="highlightButtons" checked />
+        <span>Highlight recommended buttons</span>
+      </label>
+    </section>
+
+    <section class="setting">
+      <label for="position">Panel position</label>
+      <select id="position">
+        <option value="right" selected>Right side</option>
+        <option value="left">Left side</option>
+        <option value="bottom">Below battle</option>
+      </select>
+    </section>
+
+    <section class="setting log-actions">
+      <label>Recommendation log</label>
+      <p class="hint" id="logSummary">No turns recorded yet.</p>
+      <div class="row">
+        <button type="button" id="exportLog">Export JSON</button>
+        <button type="button" id="clearLog" class="danger">Clear log</button>
+      </div>
+    </section>
+
+    <footer>
+      <p class="hint">v0.1.0 &middot; Suggest-only. Never auto-plays.</p>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

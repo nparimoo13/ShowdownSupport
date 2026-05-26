@@ -1,0 +1,159 @@
+.shsupport-overlay {
+  position: fixed;
+  top: 80px;
+  right: 16px;
+  width: 320px;
+  max-height: 70vh;
+  overflow-y: auto;
+  background: #1f2937;
+  color: #f3f4f6;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 12px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 12px;
+  z-index: 99999;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.shsupport-overlay.position-left {
+  right: auto;
+  left: 16px;
+}
+
+.shsupport-overlay.position-bottom {
+  top: auto;
+  bottom: 16px;
+  right: 16px;
+  width: 480px;
+  max-height: 40vh;
+}
+
+.shsupport-overlay.position-custom {
+  right: auto;
+  bottom: auto;
+}
+
+.shsupport-overlay.is-dragging {
+  user-select: none;
+}
+
+.shsupport-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #374151;
+  cursor: move;
+  touch-action: none;
+}
+
+.shsupport-header h2 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #60a5fa;
+}
+
+.shsupport-drag-hint {
+  color: #6b7280;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.shsupport-collapse {
+  background: transparent;
+  border: none;
+  color: #9ca3af;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 2px 6px;
+}
+
+.shsupport-primary {
+  background: #064e3b;
+  border: 1px solid #10b981;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+}
+
+.shsupport-primary .label {
+  font-size: 11px;
+  color: #6ee7b7;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 2px;
+}
+
+.shsupport-primary .action {
+  font-size: 14px;
+  font-weight: 600;
+  color: #f3f4f6;
+  margin-bottom: 4px;
+}
+
+.shsupport-primary .reason {
+  font-size: 11px;
+  color: #d1fae5;
+}
+
+.shsupport-alternatives {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.shsupport-alternatives li {
+  padding: 6px 8px;
+  border-bottom: 1px solid #2d3748;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.shsupport-alternatives li:last-child {
+  border-bottom: none;
+}
+
+.shsupport-alternatives .action {
+  font-weight: 500;
+  color: #e5e7eb;
+}
+
+.shsupport-alternatives .reason {
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+.shsupport-alternatives .score {
+  float: right;
+  color: #60a5fa;
+  font-variant-numeric: tabular-nums;
+  font-size: 11px;
+}
+
+.shsupport-confidence {
+  margin-top: 8px;
+  padding-top: 6px;
+  border-top: 1px solid #374151;
+  font-size: 10px;
+  color: #9ca3af;
+  text-align: center;
+}
+
+.shsupport-empty {
+  font-size: 11px;
+  color: #9ca3af;
+  text-align: center;
+  padding: 12px 0;
+}
+
+/* Highlight on Showdown's own move buttons */
+.shsupport-recommend {
+  outline: 3px solid #10b981 !important;
+  outline-offset: -3px !important;
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.6) !important;
+}

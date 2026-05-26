@@ -1,0 +1,86 @@
+/**
+ * Gen 7 OU: Mamoswine vs Landorus-Therian. Earthquake and Ice Shard are
+ * both useful (Ice Shard 4x SE vs Lando-T but low BP; Earthquake 1x).
+ * No Terastallization in Gen 7.
+ */
+
+import { SNAPSHOT_VERSION, type BattleSnapshot } from '@/engine/snapshot';
+
+export const mamoswineVsLando: BattleSnapshot = {
+  version: SNAPSHOT_VERSION,
+  capturedAt: 0,
+  roomId: 'battle-gen7ou-test',
+  format: 'gen7ou',
+  generation: 7,
+  turn: 1,
+  phase: 'turn',
+  canTerastallize: false,
+  recentLog: [],
+  field: { weather: null, terrain: null, pseudoWeather: [] },
+  player: {
+    slot: 'p1',
+    name: 'P',
+    isPlayer: true,
+    sideConditions: [],
+    active: {
+      ident: 'p1a: Mamoswine',
+      species: 'mamoswine',
+      displayName: 'Mamoswine',
+      level: 100,
+      hp: 361,
+      maxHp: 361,
+      hpPercent: 100,
+      status: null,
+      fainted: false,
+      active: true,
+      revealed: true,
+      types: ['Ice', 'Ground'],
+      teraType: null,
+      terastallized: false,
+      boosts: {},
+      knownMoves: [
+        { id: 'earthquake', name: 'Earthquake' },
+        { id: 'iceshard', name: 'Ice Shard' },
+        { id: 'iciclecrash', name: 'Icicle Crash' },
+        { id: 'stoneedge', name: 'Stone Edge' },
+      ],
+      ability: 'thickfat',
+      item: 'lifeorb',
+      stats: { hp: 361, atk: 394, def: 196, spa: 176, spd: 156, spe: 259 },
+    },
+    team: [],
+  },
+  opponent: {
+    slot: 'p2',
+    name: 'O',
+    isPlayer: false,
+    sideConditions: [],
+    active: {
+      ident: 'p2a: Landorus-Therian',
+      species: 'landorustherian',
+      displayName: 'Landorus-Therian',
+      level: 100,
+      hp: 319,
+      maxHp: 319,
+      hpPercent: 100,
+      status: null,
+      fainted: false,
+      active: true,
+      revealed: true,
+      types: ['Ground', 'Flying'],
+      teraType: null,
+      terastallized: false,
+      boosts: {},
+      knownMoves: [{ id: 'uturn', name: 'U-turn' }],
+      ability: 'intimidate',
+      item: 'choicescarf',
+    },
+    team: [],
+  },
+  legalActions: [
+    { id: 'move-1', kind: 'move', label: 'Earthquake', moveId: 'earthquake', moveName: 'Earthquake', pp: 16 },
+    { id: 'move-2', kind: 'move', label: 'Ice Shard', moveId: 'iceshard', moveName: 'Ice Shard', pp: 48 },
+    { id: 'move-3', kind: 'move', label: 'Icicle Crash', moveId: 'iciclecrash', moveName: 'Icicle Crash', pp: 16 },
+    { id: 'move-4', kind: 'move', label: 'Stone Edge', moveId: 'stoneedge', moveName: 'Stone Edge', pp: 8 },
+  ],
+};
